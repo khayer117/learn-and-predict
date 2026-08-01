@@ -1,0 +1,4 @@
+venv/
+rainfall_data.csv
+__pycache__/
+*.pyc

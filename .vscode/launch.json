@@ -1,0 +1,32 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug rain_prediction.py",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/rain_prediction.py",
+            "python": "${workspaceFolder}/venv/Scripts/python.exe",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "name": "Debug rain_sample_data_gen.py",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/rain_sample_data_gen.py",
+            "python": "${workspaceFolder}/venv/Scripts/python.exe",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "name": "Debug learn_and_predict_app.py",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/learn_and_predict_app.py",
+            "python": "${workspaceFolder}/venv/Scripts/python.exe",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}
