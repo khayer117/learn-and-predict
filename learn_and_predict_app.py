@@ -1,4 +1,4 @@
-import pandas as pd
+from datetime import date
 from rain_sample_data_gen import generate_rainfall_data
 from rain_prediction import predict_today
 
@@ -37,7 +37,11 @@ def main():
     print(DESCRIPTION)
 
     # Step 1: Get data size from user
-    months = get_positive_int("Enter number of months to generate sample data: ")
+    max_months = (date.today() - date(1678, 1, 1)).days // 30
+    months = get_positive_int(f"Enter number of months to generate sample data (max {max_months}): ")
+    if months > max_months:
+        print(f"\n  Error: {months} months exceeds the maximum supported range of {max_months} months.")
+        return
     num_days = months * 30
 
     # Step 2: Generate and save sample data

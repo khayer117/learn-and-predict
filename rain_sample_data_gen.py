@@ -1,5 +1,6 @@
 import pandas as pd
 import numpy as np
+from datetime import date
 
 
 def generate_rainfall_data(num_days: int) -> pd.DataFrame:
@@ -7,6 +8,12 @@ def generate_rainfall_data(num_days: int) -> pd.DataFrame:
 
     # Dates end yesterday — today's readings are not yet available
     yesterday = pd.Timestamp.today().normalize() - pd.Timedelta(days=1)
+    max_days = (date.today() - date(1678, 1, 1)).days
+    if num_days > max_days:
+        raise ValueError(
+            f"Requested {num_days} days exceeds the maximum supported range of {max_days} days "
+            f"({max_days // 30} months) due to pandas date limits."
+        )
     dates = pd.date_range(end=yesterday, periods=num_days, freq='D')
 
     temperature = np.round(np.random.uniform(18.0, 32.0, size=num_days), 1)
