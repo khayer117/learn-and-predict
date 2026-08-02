@@ -11,6 +11,13 @@ DESCRIPTION = """
   This app generates synthetic historical rainfall data,
   trains a Gradient Boosting model on it, and predicts
   today's expected rainfall in millimetres (mm).
+
+  Location profile: Bangladesh, South Asia
+  Seasonal model:
+    Jun-Sep  Monsoon       (heavy rain, high humidity)
+    Oct-Nov  Post-monsoon  (tapering rain, cooling)
+    Dec-Feb  Dry winter    (very little rain)
+    Mar-May  Pre-monsoon   (rising heat, thunderstorms)
 ============================================================
 """
 
@@ -45,7 +52,7 @@ def main():
     num_days = months * 30
 
     # Step 2: Generate and save sample data
-    print(f"\n  Generating {num_days} days of sample rainfall data...")
+    print(f"\n  Generating {num_days} days of sample rainfall data (Bangladesh climate profile)...")
     df = generate_rainfall_data(num_days)
     df.to_csv(CSV_PATH, index=False)
 

@@ -1,6 +1,6 @@
 # Rain Learn & Predict
 
-A Python command-line app that generates synthetic historical rainfall data, trains machine learning models on it, and predicts today's chance of rain and expected rainfall amount.
+A Python command-line app that generates synthetic historical rainfall data modeled on the **Bangladesh (South Asia) climate**, trains machine learning models on it, and predicts today's chance of rain and expected rainfall amount.
 
 ## How It Works
 
@@ -8,6 +8,17 @@ A Python command-line app that generates synthetic historical rainfall data, tra
 2. A **Gradient Boosting Regressor** is trained to predict rainfall amount (mm)
 3. A **Gradient Boosting Classifier** is trained to predict chance of rain (%)
 4. Both models use 9 features derived from the historical data to produce today's prediction
+
+## Location Profile — Bangladesh, South Asia
+
+Synthetic data follows Bangladesh's real seasonal patterns:
+
+| Season | Months | Rainfall | Humidity |
+|---|---|---|---|
+| Monsoon | Jun–Sep | Heavy (22–29 rain days/month) | 80–97% |
+| Post-monsoon | Oct–Nov | Tapering off | 50–82% |
+| Dry winter | Dec–Feb | Very little (0–3 rain days/month) | 40–65% |
+| Pre-monsoon | Mar–May | Rising, thunderstorms | 50–87% |
 
 ## Features Used for Prediction
 
