@@ -1,4 +1,4 @@
-# Rain Learn & Predict
+# Learn & Predict (Rainfall)
 
 A Python command-line app that generates synthetic historical rainfall data modeled on the **Bangladesh (South Asia) climate**, trains machine learning models on it, and predicts today's chance of rain and expected rainfall amount.
 
