@@ -4,7 +4,7 @@ A Python command-line app that generates synthetic historical rainfall data mode
 
 ## How It Works
 
-1. You provide a number of months — the app generates that many days of synthetic weather data ending yesterday
+1. You provide a number of months — the app generates that many days of synthetic weather data ending yesterday (skip data preparation if real data available)
 2. A **Gradient Boosting Regressor** is trained to predict rainfall amount (mm)
 3. A **Gradient Boosting Classifier** is trained to predict chance of rain (%)
 4. Both models use 9 features derived from the historical data to produce today's prediction
